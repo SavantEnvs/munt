@@ -1,0 +1,9 @@
+project: savantenvs/munt
+target: fuzz_rom_data
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_rom_data/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_rom_data
+    libfuzzer: true
+    timeout: 10
